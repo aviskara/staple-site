@@ -27,6 +27,10 @@
   ul.task li.done::after { content:"✓"; position:absolute; left:0; top:.42em; width:13px;
     color:var(--card); font:700 10px/13px -apple-system,system-ui,sans-serif; text-align:center; }
   ul.task li.done { color:var(--muted); }
+  .new { display:inline-block; margin-left:6px; padding:1px 6px; border:1px solid var(--accent);
+    border-radius:3px; color:var(--accent); white-space:nowrap; vertical-align:.12em;
+    font:600 10px/1.5 ui-monospace,"SF Mono",Menlo,monospace; letter-spacing:.06em;
+    text-transform:uppercase; }
   .ideas { color:var(--secondary); }
   .ideas li { margin-bottom:6px; }
 </style>
@@ -48,6 +52,7 @@
   <p class="legend">
     <span><i class="box on"></i> already in your build</span>
     <span><i class="box"></i> not yet</span>
+    <span><span class="new" style="margin-left:0">new in 0.3</span> arrived with the latest beta</span>
   </p>
 
   <section class="horizon">
@@ -65,8 +70,8 @@
     <ul class="task">
       <li class="done">Follow someone and see where they want to go</li>
       <li class="done">Choose whether new followers need your approval</li>
-      <li>Their scores on the restaurant page itself, not just in your own list</li>
-      <li>A notification when someone follows you</li>
+      <li class="done">Their scores on the restaurant page itself, not just in your own list <span class="new">new in 0.3</span></li>
+      <li class="done">A notification when someone follows you <span class="new">new in 0.3</span></li>
     </ul>
   </section>
 
@@ -76,14 +81,14 @@
 
     <h3>Restaurant pages worth reading</h3>
     <ul class="task">
-      <li>What the people you follow scored it</li>
-      <li>What everyone on Staple scored it, as one number for context</li>
-      <li>The dishes people actually order, and the ones they say to skip</li>
+      <li class="done">What the people you follow scored it <span class="new">new in 0.3</span></li>
+      <li class="done">What everyone on Staple scored it, as one number for context <span class="new">new in 0.3</span></li>
+      <li class="done">The dishes people actually order, and the ones they say to skip <span class="new">new in 0.3</span></li>
     </ul>
 
     <h3>Profiles worth visiting</h3>
     <ul class="task">
-      <li>The ranked list of someone you follow, and how they score on average</li>
+      <li class="done">The ranked list of someone you follow, and how they score on average <span class="new">new in 0.3</span></li>
       <li>A review of your own year — monthly, quarterly, and a proper end-of-year</li>
     </ul>
 
@@ -93,7 +98,7 @@
       <li>A better tally, with a real tiebreaker when the vote is split</li>
       <li>A budget for the night, set up front</li>
       <li>Edit what's on the table after you've proposed it</li>
-      <li>Change your ranking after you've already voted</li>
+      <li class="done">Change your ranking after you've already voted</li>
     </ul>
 
   </section>
